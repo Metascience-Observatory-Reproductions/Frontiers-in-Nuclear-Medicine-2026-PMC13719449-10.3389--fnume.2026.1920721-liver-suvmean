@@ -1,0 +1,8 @@
+seeds 0-20000, NumPy legacy normal and uniform, stream positions 0-26, 3 targets x (14, 12 values)
+240012 best-per-(seed, kind, n, target) fits; the 5 smallest largest-residuals:
+  0.0116  seed 15291 uniform start 23 n 12 target synthetic / real - 1
+  0.0133  seed 11557 uniform start 20 n 12 target synthetic / real - 1
+  0.0137  seed 3737 normal start 2 n 12 target synthetic / real - 1
+  0.0142  seed 6359 normal start 9 n 12 target synthetic / real - 1
+  0.0145  seed 11686 uniform start 24 n 12 target synthetic / real - 1
+matches with every residual <= 0.001: 0

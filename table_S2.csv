@@ -1,0 +1,5 @@
+Parameter,n,Real FDG (mean ± SD),Synthetic FDG (mean ± SD),Pearson r,P value,Spearman ρ,Paired t-test P value,Bias (synthetic - real),Difference SD,95% LoA lower,95% LoA upper
+SUVmax,14,4.90±5.06,4.90±5.02,1,<0.001,1,0.8157,0.004,0.0622,-0.118,0.1259
+SUVmean,14,2.61±1.75,2.61±1.74,0.9995,<0.001,0.9945,0.7622,0.0047,0.0571,-0.1072,0.1167
+SUVpeak,13,4.41±4.50,4.48±4.49,0.9991,<0.001,0.9986,0.2053,0.0728,0.1959,-0.3112,0.4567
+Liver SUVmean,14,3.40±0.75,3.39±0.75,0.9933,<0.001,0.978,0.9669,-0.001,0.0871,-0.1717,0.1698
